@@ -1,0 +1,4 @@
+Never send messages automatically.
+Verify dates before publishing.
+Log every check.
+Log every check.
