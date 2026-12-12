@@ -1,0 +1,3 @@
+Never send messages automatically.
+Verify dates before publishing.
+Record only meaningful changes.
